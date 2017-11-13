@@ -2,7 +2,7 @@
 This is the library to simplifying your android code.
 
 **Code sample (for Java)**
-```
+```Java
 @ThreadHandler
 interface MainHander{
     @NotProguard
@@ -35,7 +35,7 @@ public class MainActivity extends AnnotationActivity {
 }
 ```
 **Code sample (for kotlin)**
-```
+```kotlin
 @ThreadHandler
 interface MainHander{
     @NotProguard
