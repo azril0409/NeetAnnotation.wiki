@@ -1,5 +1,5 @@
 ## @NActivity
-You can enhance your Activitywith the @NActivity annotation<br/>
+You can enhance your Activity with the @NActivity annotation<br/>
 Its value parameter must be a valid layout id, that will be used as the Content View for the activity.
 
 Usage example:
