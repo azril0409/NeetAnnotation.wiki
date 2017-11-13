@@ -34,8 +34,8 @@ public class MainActivity extends AnnotationActivity {
     }
 }
 ```
-**Code sample (for kotlin)**
-```kotlin
+**Code sample (for Kotlin)**
+```Kotlin
 @ThreadHandler
 interface MainHander{
     @NotProguard
