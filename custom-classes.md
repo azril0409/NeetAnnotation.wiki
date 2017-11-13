@@ -1,13 +1,13 @@
 ## @NBean
 You can enhance your class with the @NBean annotation.
-```
+```java
 @NBean
 public class MyClass{
 
 }
 ```
 ## **Injecting enhanced classes**
-```
+```java
 @NBean
 public class MyClass{
 
@@ -21,7 +21,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 Also can omit @NBean.
 For the case, it will be @NBean(NBean.Scope.Default).
-```
+```java
 public class MyClass{
 
 }
@@ -33,13 +33,13 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **newInstance**
-```
+```java
 public class MyActivity extends Activity{
     MyClass myClass = BeanHelp.newInstance(this,MyClass.class);
 }
 ```
 ## **Injecting implementations in assignable**
-```
+```java
 public interface MyInterface{
 }
 
@@ -55,7 +55,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ### **Executing code after dependency injection**
-```
+```java
 @Bean
 public class MyClass  {
 
@@ -67,14 +67,14 @@ public class MyClass  {
 ###  **Scopes**
 * the default scope: a new bean instance is created each time a bean must be injected.
 * the singleton scope: a new instance of the bean is created the first time it is needed. It is then retained and the same instance is always injected.
-```
+```java
 @NBean(NBean.Scope.Singleton)
 public class MyClass  {
 
 }
 ```
 ### Usage example:
-```
+```java
 @NBean
 public class MyProgressDialog  {
     @RootContext
