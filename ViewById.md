@@ -1,0 +1,15 @@
+## **@ViewById**
+**@ViewById** annotation is the same as calling the findViewById() method.<br/>
+The view id can be set in the annotation parameter, ie @ViewById(R.id.text1).<br/>
+If the view id is not set, the name of the field will be used. 
+```
+@NActivity (R.layout.main)
+public class MyActivity extends AnnotationActivity{
+    @ViewById(R.id.text1)
+    TextView textView;
+
+    // Injects R.id.text2
+    @ViewById
+    TextView text2;
+}
+```
