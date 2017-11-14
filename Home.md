@@ -41,7 +41,7 @@ interface MainHander{
     @NotProguard
     fun doSomeThingInBackground()
     @NotProguard
-    fun showResultInUIThread(String newText)
+    fun showResultInUIThread(newText:String)
 }
 
 @EActivity(R.layout.activity_main)
@@ -62,7 +62,7 @@ class MainActivity :AnnotationActivity() {
     }
 
     @UIThread
-    fun showResultInUIThread(String newText){
+    fun showResultInUIThread(newText:String){
         textView.text = newText
     }
 }
