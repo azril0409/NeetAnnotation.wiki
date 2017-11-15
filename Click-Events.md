@@ -28,7 +28,7 @@ public class MyActivity extends AnnotationActivity{
     }
 
     @Click({R.id.button4,R.id.button5})
-    void wwoButtonsClicked(){
+    void twoButtonsClicked(){
         //TODO something when button4 or button5 clicked
     }
 }
@@ -75,7 +75,7 @@ public class MyActivity extends AnnotationActivity{
     }
 
     @LongClick({R.id.button4,R.id.button5})
-    void wwoButtonsLongClicked(){
+    void twoButtonsLongClicked(){
         //TODO something when button4 or button5 long clicked
     }
 }
