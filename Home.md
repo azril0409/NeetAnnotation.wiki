@@ -11,7 +11,7 @@ interface MainHander{
     void showResultInUIThread(String newText);
 }
 
-@EActivity(R.layout.activity_main)
+@NActivity(R.layout.activity_main)
 public class MainActivity extends AnnotationActivity {
     @ViewById(R.id.textView)
     TextView textView;
@@ -44,7 +44,7 @@ interface MainHander{
     fun showResultInUIThread(newText:String)
 }
 
-@EActivity(R.layout.activity_main)
+@NActivity(R.layout.activity_main)
 class MainActivity :AnnotationActivity() {
     @ViewById(R.id.textView)
     lateinit var textView:TextView
