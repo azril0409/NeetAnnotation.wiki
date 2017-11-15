@@ -55,7 +55,7 @@ public class MainActivity extends AnnotationActivity{
     @Background
     void doSomeThingInBackground(){
         //TODO something in background thread
-        mainHander.showResultInUIThread()
+        mainHander.showResultInUIThread();
     }
 
     void showResultInUIThread(){
@@ -82,7 +82,7 @@ public class MainActivity extends AnnotationActivity{
     @Background
     void doSomeThingInBackground(){
         //TODO something in background thread
-        mainHander.showResultInUIThread()
+        mainHander.showResultInUIThread();
     }
 
     @UiThread
