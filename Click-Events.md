@@ -16,43 +16,33 @@ public class MyActivity extends AnnotationActivity{
         //TODO something when button1 clicked
     }
 
-    // listen R.id.button2 click event
+    // listen R.id.button2 click event 
     @Click
-    void button2Clicked(View view){
+    void button2 (){
         //TODO something when button2 clicked
     }
 
-    // listen R.id.button3 click event 
-    @Click
-    void button3(){
+    @Click(R.id.button3)
+    void onClicked(){
         //TODO something when button3 clicked
     }
 
-    // listen R.id.button4 click event 
-    @Click
-    void button4(View view){
-        //TODO something when button4 clicked
-    }
-
-    @Click(R.id.button5)
-    void onClicked(){
-        //TODO something when button5 clicked
-    }
-
-    @Click(R.id.button6)
-    void onClicked(View view){
-        //TODO something when button6 clicked
-    }
-
-    @Click({R.id.button7,R.id.button8})
+    @Click({R.id.button4,R.id.button5})
     void wwoButtonsClicked(){
-        //TODO something when button7 or button8 clicked
+        //TODO something when button4 or button5 clicked
     }
+}
+```
+parameter type can be View or nothing
+```java
+@Click
+void button1Clicked(){
+   //TODO something when button1 clicked
+}
 
-    @Click({R.id.button9,R.id.button10})
-    void wwoButtonsClicked(View view){
-        //TODO something when button9 or button10 clicked
-    }
+@Click
+void button1Clicked(View view){
+    //TODO something when button1 clicked
 }
 ```
 ## **@LongClick**
@@ -69,46 +59,36 @@ If the view id is not set, the name of the method will be used to guess the view
 public class MyActivity extends AnnotationActivity{
     // listen R.id.button1 long click event
     @LongClick
-    void button1Clicked(){
+    void button1LongClicked(){
         //TODO something when button1 long clicked
     }
 
-    // listen R.id.button2 long click event
+    // listen R.id.button2long click event 
     @LongClick
-    void button2Clicked(View view){
+    void button2(){
         //TODO something when button2 long clicked
     }
 
-    // listen R.id.button3 long click event 
-    @LongClick
-    void button3(){
+    @LongClick(R.id.button3)
+    void onLongClicked(){
         //TODO something when button3 long clicked
     }
 
-    // listen R.id.button4 long click event 
-    @LongClick
-    void button4(View view){
-        //TODO something when button4 long clicked
+    @LongClick({R.id.button4,R.id.button5})
+    void wwoButtonsLongClicked(){
+        //TODO something when button4 or button5 long clicked
     }
+}
+```
+parameter type can be View or nothing
+```java
+@LongClick
+void button1LongClick(){
+   //TODO something when button1 long clicked
+}
 
-    @LongClick(R.id.button5)
-    void onClicked(){
-        //TODO something when button5 long clicked
-    }
-
-    @LongClick(R.id.button6)
-    void onClicked(View view){
-        //TODO something when button6 long clicked
-    }
-
-    @LongClick({R.id.button7,R.id.button8})
-    void wwoButtonsClicked(){
-        //TODO something when button7 or button8 long clicked
-    }
-
-    @LongClick({R.id.button9,R.id.button10})
-    void wwoButtonsClicked(View view){
-        //TODO something when button9 or button10 long clicked
-    }
+@LongClick
+void button1LongClick(View view){
+    //TODO something when button1 long  clicked
 }
 ```
