@@ -4,7 +4,7 @@ If the resource id is not set, the name of the field will be used.<br/>
 
 ## **@ResString**
 The @ResString annotation can be used to retrieve string resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResString(R.string.hello_word)
@@ -16,7 +16,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResStringArray**
 The @ResStringArray annotation can be used to retrieve string-array resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResStringArray(R.array.array)
@@ -28,7 +28,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResBoolean**
 The @ResBoolean annotation can be used to retrieve bool resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResBoolean(R.bool.is_enabled)
@@ -40,7 +40,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResDimen**
 The @ResDimen annotation can be used to retrieve dimen resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResDimen(R.dimen.activity_horizontal_margin)
@@ -52,7 +52,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResInt**
 The @ResInt annotation can be used to retrieve integer resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResInt(R.integer.value)
@@ -64,7 +64,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResIntArray**
 The @ResIntArray annotation can be used to retrieve integer-array resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResIntArray(R.array.array)
@@ -76,7 +76,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResColor**
 The @ResColor annotation can be used to retrieve color resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResColor(R.color.backgroundColor)
@@ -88,7 +88,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResDrawable**
 The @ResDrawable annotation can be used to retrieve drawable resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResDrawable(R.drwable.background)
@@ -100,7 +100,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResAnimation**
 The @ResAnimation annotation can be used to retrieve animation resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResAnimation(R.anim.fadein)
@@ -112,7 +112,7 @@ public class MyActivity extends AnnotationActivity{
 ```
 ## **@ResLayoutAnimation**
 The @ResLayoutAnimation annotation can be used to retrieve layout-animation resources.
-```
+```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
   @ResLayoutAnimation(R.anim.fadein)
