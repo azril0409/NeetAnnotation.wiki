@@ -17,8 +17,9 @@
 * How to inject [HandlerService](https://github.com/azril0409/NeetAnnotation/wiki/HandlerService)<br>
 
 ## **Event**
-Listening to [click & long click events](https://github.com/azril0409/NeetAnnotation/wiki/Click-Events)<br>
-Listening to [AdapterView events](https://github.com/azril0409/NeetAnnotation/wiki/AdapterView-Events)<br>
-Listening to [touch events](https://github.com/azril0409/NeetAnnotation/wiki/Touch-Events)<br>
-Listening to [text change events](https://github.com/azril0409/NeetAnnotation/wiki/Text-Change-Events)<br>
-Listening to [Options Menu events](https://github.com/azril0409/NeetAnnotation/wiki/TouchEvents)<br>
+* Listening to [click & long click events](https://github.com/azril0409/NeetAnnotation/wiki/Click-Events)<br>
+* Listening to [AdapterView events](https://github.com/azril0409/NeetAnnotation/wiki/AdapterView-Events)<br>
+* Listening to [touch events](https://github.com/azril0409/NeetAnnotation/wiki/Touch-Events)<br>
+* Listening to [text change events](https://github.com/azril0409/NeetAnnotation/wiki/Text-Change-Events)<br>
+* Listening to [Options Menu events](https://github.com/azril0409/NeetAnnotation/wiki/Touch-Events)<br>
+* Listening to [Focus & Checked Change events](https://github.com/azril0409/NeetAnnotation/wiki/Checked-Change-Events)<br>
