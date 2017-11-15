@@ -1,7 +1,5 @@
 ## **Defining the SharedPreferences**
 First, Should create an interface annotated with @SharedPref to define the SharedPreferences.<br/>
-The resource id or String can be set in the annotation parameter.<br/>
-If the not set any parameter, the name of the field will be used.<br/>
 
 ```java
 @SharedPref
@@ -42,6 +40,8 @@ public class MyActivity extends Activity{
 ```
 ## **Set value**
 The methed return Void and one parameter.<br/>
+The resource id or String can be set in the annotation parameter.<br/>
+If the not set any parameter, the name of the field will be used.<br/>
 It is the same as calling the edit().putXXX().apply() method.
 ```java
 @SharedPref
@@ -58,6 +58,8 @@ public interface MyPrefs {
 ```
 ## **Get Value**
 The methed return nat Void and no parameter.<br/>
+The resource id or String can be set in the annotation parameter.<br/>
+If the not set any parameter, the name of the field will be used.<br/>
 It is the same as calling the getXXX() method.
 ```java
 @SharedPref
