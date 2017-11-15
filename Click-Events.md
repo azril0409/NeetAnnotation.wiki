@@ -34,7 +34,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@LongClick**
-The `@LongClick` annotation indicates that a method must be called when the corresponding view is clicked.<br/>
+The `@LongClick` annotation indicates that a method must be called when the corresponding view is long clicked.<br/>
 
 The view id can be set in the annotation parameter, ie `@LongClick(R.id.myButton)`.<br/>
 If the same method handles multiple views, multiple view ids can be given in the following format:
