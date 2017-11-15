@@ -18,7 +18,7 @@ public class MyActivity extends AnnotationActivity{
 
     // listen R.id.button2 click event 
     @Click
-    void button2 (){
+    void button2(){
         //TODO something when button2 clicked
     }
 
