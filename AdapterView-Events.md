@@ -53,5 +53,15 @@ void myListView1ItemClicked(View view, int position){
 void myListView1ItemClicked(View view, MyItem item){
     //TODO something when myListView1 item click
 }
+
+@ItemClick
+void myListView1ItemClicked(int position, View view){
+    //TODO something when myListView1 item click
+}
+
+@ItemClick
+void myListView1ItemClicked(MyItem item, View view){
+    //TODO something when myListView1 item click
+}
 ```
 
