@@ -13,13 +13,17 @@
 * How to inject [Resources](https://github.com/azril0409/NeetAnnotation/wiki/Resources)<br>
 * How to inject [Intent Extras](https://github.com/azril0409/NeetAnnotation/wiki/intent-extras)<br>
 * How to inject [Android System Services](https://github.com/azril0409/NeetAnnotation/wiki/android-system-services)<br>
-* How to inject [SharedPreferences](https://github.com/azril0409/NeetAnnotation/wiki/SharedPreferences)<br>
-* How to inject [HandlerService](https://github.com/azril0409/NeetAnnotation/wiki/HandlerService)<br>
 
 ## **Event**
 * Listening to [click & long click events](https://github.com/azril0409/NeetAnnotation/wiki/Click-Events)<br>
 * Listening to [AdapterView events](https://github.com/azril0409/NeetAnnotation/wiki/AdapterView-Events)<br>
 * Listening to [touch events](https://github.com/azril0409/NeetAnnotation/wiki/Touch-Events)<br>
 * Listening to [text change events](https://github.com/azril0409/NeetAnnotation/wiki/Text-Change-Events)<br>
-* Listening to [Options Menu events](https://github.com/azril0409/NeetAnnotation/wiki/Touch-Events)<br>
+* Listening to [Options Menu events](https://github.com/azril0409/NeetAnnotation/wiki/Options-Menu-Events)<br>
 * Listening to [Focus & Checked Change events](https://github.com/azril0409/NeetAnnotation/wiki/Checked-Change-Events)<br>
+
+## **Other**
+* How to handle [Activity results](https://github.com/azril0409/NeetAnnotation/wiki/OnActivityResult)<br>
+* How to use the simple [Rest API](https://github.com/azril0409/NeetAnnotation/wiki/Rest-API)<br>
+* How to use [SharedPreferences](https://github.com/azril0409/NeetAnnotation/wiki/SharedPreferences)<br>
+* How to use [HandlerService](https://github.com/azril0409/NeetAnnotation/wiki/HandlerService)<br>
