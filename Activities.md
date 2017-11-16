@@ -4,7 +4,7 @@ Its value parameter must be a valid layout id, that will be used as the Content 
 
 **Usage example:**
 ```java
-@NActivity (R.layout.main)
+@NActivity(R.layout.main)
 public class MyActivity extends Activity {
 
     @Override
@@ -39,11 +39,11 @@ public class MyActivity extends Activity {
 ```
 or
 ```java
-@NActivity (R.layout.main)
+@NActivity(R.layout.main)
 public class MyActivity extends AnnotationActivity{}
 ```
 if compile **NeetAnnotationSupport.jar**
 ```java
-@NActivity (R.layout.main)
+@NActivity(R.layout.main)
 public class MyActivity extends AnnotationCompatActivity{}
 ```
