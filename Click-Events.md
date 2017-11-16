@@ -33,7 +33,7 @@ public class MyActivity extends AnnotationActivity{
     }
 }
 ```
-parameter type can be View or nothing
+Parameter type can be View or nothing
 ```java
 @Click
 void button1Clicked(){
