@@ -1,7 +1,8 @@
-## @NService
-
-You can enhance your Service with the @NService annotation<br/>
-Its value parameter will return on onStartCommand with extends AnnotationService
+## **@NService**
+You can enhance your Service with the @NService annotation.<br/>
+Its value parameter will return on onStartCommand with extends AnnotationService.<br/>
+<br/>
+**Usage example:**
 ```
 @NService
 public class MyService extends Service{
