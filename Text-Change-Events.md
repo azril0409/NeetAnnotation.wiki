@@ -31,7 +31,7 @@ public class MyActivity extends AnnotationActivity{
     }
 }
 ```
-parameter type can be int for View or String
+Parameter type can be int for View or String
 ```java
 @TextChange
 void myEditText1TextChanged(){
