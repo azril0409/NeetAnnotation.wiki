@@ -1,7 +1,7 @@
 The `@TextChange` annotation is intended to be used on methods to receive events defined by `android.text.TextWatcher.afterTextChanged(Editable)`.<br/>
 All methods may have zero to three parameters.<br/>
-The view id can be set in the annotation parameter, ie @TextChange(R.id.myEditText).<br/>
-If the same method handles multiple views, multiple view ids can be given in the following format: @TextChange({R.id.myEditText, R.id.myOtherEditText}).<br/>
+The view id can be set in the annotation parameter, ie `@TextChange(R.id.myEditText)`.<br/>
+If the same method handles multiple views, multiple view ids can be given in the following format: `@TextChange({R.id.myEditText, R.id.myOtherEditText})`.<br/>
 If the view id is not set, the name of the method will be used to guess the view id.<br/>
 <br/>
 **Usage example:**
