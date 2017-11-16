@@ -1,6 +1,6 @@
 ## **@SystemService**
-The @SystemService annotation indicates that an activity field should be injected with the corresponding Android System service.<br/>
-It is the same as calling the Context.getSystemService() method.<br/>
+The `@SystemService` annotation indicates that an activity field should be injected with the corresponding Android System service.<br/>
+It is the same as calling the **Context.getSystemService()** method.<br/>
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
