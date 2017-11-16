@@ -1,8 +1,10 @@
-## @NFragment
+## **@NFragment**
 
-You can enhance your Fragment with the @NFragment annotation<br/>
-Its value parameter must be a valid layout id, that will be used as the View for return the onCreateView.
-```
+You can enhance your Fragment with the `@NFragment` annotation<br/>
+Its value parameter must be a valid layout id, that will be used as the View for return the `onCreateView`.
+
+**Usage example:**
+```java
 @NFragment
 public class MyFragment extends Fragment{
 
@@ -43,13 +45,13 @@ public class MyFragment extends Fragment{
 }
 ```
 or
-```
+```java
 @NFragment
 public class MyFragment extends AnnotationFragment{
 }
 ```
-if compile NeetAnnotationSupport.jar
-```
+if compile `NeetAnnotationSupport.jar`
+```java
 @NFragment
 public class MyFragment extends AnnotationSupportFragment{
 }
