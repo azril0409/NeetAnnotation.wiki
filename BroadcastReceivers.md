@@ -30,12 +30,10 @@ The method will be call when `@ReceiverAction` annotation parameter will be same
 If the `@ReceiverAction` annotation parameter not set,it will be call when intent action is null.<br/>
 <br/>
 The method may have multiple parameters :<br/>
-<br/>
 * An `android.content.Context` which will be the context given in void `onReceive(Context, Intent)`.<br/>
 * An `android.content.Intent` which will be the intent given in void `onReceive(Context, Intent)`.<br/>
 * An `android.os.Bundle` which will be the `intent.getExtras()`.<br/>
 * Any native, `android.os.Parcelable` or `java.io.Serializable` parameters annotated with `@ReceiverAction.Extra` which will be the extra put in the intent. The key of this extra is the value of the annotation `@ReceiverAction.Extra` if set or the name of the parameter<br/>
-<br/>
 
 **Usage example:**
 ```java
