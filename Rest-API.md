@@ -7,7 +7,7 @@ You must add the `NeetRestApi` plugin your project
 ## **Create your REST API interface**
 The Rest API works with a `@RestApi` annotated interface. It's the entry point
 ### **Converters**
-You MUST define converters field on this `@RestApi` annotation, which corresponds to the Spring `HttpMessageConverter`s that will be provided to the `RestTemplate`.<br/>
+You must define converters field on this `@RestApi` annotation, which corresponds to the Spring `HttpMessageConverter`s that will be provided to the `RestTemplate`.<br/>
 <br/>
 **example for Google Maps Elevation API**
 ```java
@@ -31,7 +31,7 @@ public interface MyRestClient {
     Response requestFind();
 }
 ```
-### `Interceptors`
+### **Interceptors**
 It may be useful to add an [interceptor](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/client/ClientHttpRequestInterceptor.html) to your Rest client. You can do that with the `interceptors` field in `@RestApi` annotation.
 
 ```java
@@ -71,3 +71,35 @@ public interface MyRestClient {
 }
 ```
 # **REST API methods**
+## **@Path**
+You can annotate your method parameters with the @Path annotation, to explicitly mark them as path variables. You must add the corresponding placeholder in the URL. 
+You must  set a URL variable name than the method parameter name, by using the @Path annotation parameter.
+
+```java
+@RestApi(rootUrl = "https://maps.googleapis.com/maps/api", converters = {GsonHttpMessageConverter.class})
+public interface MyRestClient {
+    @Get("/elevation/json?locations={latitude},{longitude}")
+    Response requestFind(@Path("latitude") float latitude, @Path("longitude") float longitude);
+}
+```
+@Body
+This annotation can be used to add a http message body parameter to the request from a method parameter. This annotation only can be used with a method which be annotated with @Post, @Put, @Delete or @Patch. Only one @Body parameter is acceptable in the method.
+
+```java
+@RestApi(rootUrl = "https://maps.googleapis.com/maps/api", converters = {GsonHttpMessageConverter.class})
+public interface MyRestClient {
+    @Get("/elevation/json?locations={latitude},{longitude}")
+    Response requestFind(@Path("latitude") float latitude, @Path("longitude") float longitude, @Body String content);
+}
+```
+
+
+
+
+
+
+
+
+
+
+Parameterized class
