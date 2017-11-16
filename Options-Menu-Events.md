@@ -1,8 +1,8 @@
 You can easily add options menu support in your app, with the `@NToolBar`, `@OptionsMenu`, `@OptionsItem` annotations.<br/>
 <br/>
-`@NToolBar` lets you specify the menu resource to use in toolbar<br/>
-`@OptionsMenu` lets you specify the menu resource to use<br/>
-`@OptionsItem` marks methods that receives menu selection events<br/>
+* `@NToolBar` lets you specify the menu resource to use in toolbar<br/>
+* `@OptionsMenu` lets you specify the menu resource to use<br/>
+* `@OptionsItem` marks methods that receives menu selection events<br/>
 <br/>
 The view id can be set in the annotation parameter, ie `@OptionsItem(R.id.myMenuItem).`<br/>
 If the same method handles multiple views, multiple view ids can be given in the following format: `@OptionsItem({R.id.myMenuItem, R.id.myOtherMenuItem})`.<br/>
