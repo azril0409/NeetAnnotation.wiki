@@ -7,7 +7,7 @@ Any native, `android.os.Parcelable` or `java.io.Serializable` parameters annotat
 
 **Usage example:**
 ```java
-@NActivity(R.layout.main)
+@NActivity
 public class MyActivity extends Activity{
     @OnActivityResult(REQUEST_CODE)
     void onResultOK(Intent data) {
