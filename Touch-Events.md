@@ -31,7 +31,7 @@ public class MyActivity extends AnnotationActivity{
     }
 }
 ```
-parameter type can be int for View or MotionEvent
+parameter type can be View or MotionEvent
 ```java
 @Touch
 void myView1Touched(){
