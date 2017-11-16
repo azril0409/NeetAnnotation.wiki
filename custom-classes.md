@@ -1,5 +1,7 @@
 ## @NBean
-You can enhance your class with the @NBean annotation.
+You can enhance your class with the `@NBean` annotation.<br/>
+<br/>
+**Usage example:**
 ```java
 @NBean
 public class MyClass{
@@ -19,8 +21,8 @@ public class MyActivity extends AnnotationActivity{
     MyClass myClass;
 }
 ```
-Also can omit @NBean.
-For the case, it will be @NBean(NBean.Scope.Default).
+Also can omit `@NBean`.
+For the case, it will be `@NBean(NBean.Scope.Default)`.
 ```java
 public class MyClass{
 
