@@ -11,22 +11,26 @@ Any native, `android.os.Parcelable` or `java.io.Serializable` parameters annotat
 public class MyActivity extends Activity{
     @OnActivityResult(REQUEST_CODE)
     void onResultOK(Intent data) {
-        //TODO something when requestCode is REQUEST_CODE and resultCode is android.app.Activity.RESULT_OK
+        //TODO something when requestCode is REQUEST_CODE and
+        //resultCode is android.app.Activity.RESULT_OK
     }
 
     @OnActivityResult(REQUEST_CODE2)
     void onResultOK(Bundle data) {
-        //TODO something when requestCode is REQUEST_CODE2 and resultCode is android.app.Activity.RESULT_OK
+        //TODO something when requestCode is REQUEST_CODE2 and
+        //resultCode is android.app.Activity.RESULT_OK
     }
 
     @OnActivityResult(value = REQUEST_CODE, resultCode = RESULT_CANCELED)
     void onResultCanceled(@OnActivityResult.Extra("name") String name) {
-        //TODO something when requestCode is REQUEST_CODE and resultCode is android.app.Activity.RESULT_CANCELED
+        //TODO something when requestCode is REQUEST_CODE and
+        //resultCode is android.app.Activity.RESULT_CANCELED
     }
 
     @OnActivityResult(value = REQUEST_CODE2, resultCode = RESULT_CANCELED)
     void onResultCanceled() {
-        //TODO something when requestCode is REQUEST_CODE2 and resultCode is android.app.Activity.RESULT_CANCELED
+        //TODO something when requestCode is REQUEST_CODE2 and
+        //resultCode is android.app.Activity.RESULT_CANCELED
     }
 }
 ```
