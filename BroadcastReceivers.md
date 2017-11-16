@@ -29,7 +29,7 @@ public class MyService extends AnnotationBroadcastReceiver{
 The method will be call when `@ReceiverAction` annotation parameter will be same to action.<br/>
 If the `@ReceiverAction` annotation parameter not set,it will be call when intent action is null.<br/>
 <br/>
-Method annotated with `@ReceiverAction` may have the following parameters :<br/>
+The method may have multiple parameters :<br/>
 <br/>
 * An `android.content.Context` which will be the context given in void `onReceive(Context, Intent)`.<br/>
 * An `android.content.Intent` which will be the intent given in void `onReceive(Context, Intent)`.<br/>
