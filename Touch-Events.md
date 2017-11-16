@@ -1,7 +1,7 @@
 The `@Touch` `@TouchDown` `@TouchMove` `@TouchUp` annotation indicates that a method must be called when the corresponding view touch event.<br/>
 All methods may have zero to two parameters.<br/>
 The view id can be set in the annotation parameter, ie `@Touch(R.id.myView)`.<br/>
-If the same method handles multiple views, multiple view ids can be given in the following format: `@ItemClick({R.id.myView, R.id.myView})`.<br/>
+If the same method handles multiple views, multiple view ids can be given in the following format: `@ItemClick({R.id.myView, R.id.myOtherView})`.<br/>
 If the view id is not set, the name of the method will be used to guess the view id.<br/>
 <br/>
 **Usage example:**
