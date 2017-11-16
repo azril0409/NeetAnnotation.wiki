@@ -1,6 +1,6 @@
 ## **@NService**
-You can enhance your Service with the @NService annotation.<br/>
-Its value parameter will return on onStartCommand with extends AnnotationService.<br/>
+You can enhance your Service with the `@NService` annotation.<br/>
+Its value parameter will return on `onStartCommand`.<br/>
 <br/>
 **Usage example:**
 ```
