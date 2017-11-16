@@ -37,7 +37,7 @@ public class MyActivity extends AnnotationActivity{
     }
 }
 ```
-When use toolBar example:
+Or use toolBar example:
 ```java
 @NActivity
 @NToolBar(resId = R.id.toolBar , menuId = R.menu.myMenu)
