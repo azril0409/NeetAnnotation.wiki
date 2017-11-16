@@ -1,9 +1,9 @@
-All @ResXXX annotations indicate the field should be injected with the corresponding Android resource from `res `folder.<br/>
-The resource id can be set in the annotation parameter, ie @ResString(R.string.hello_word).<br/>
+All `@ResXXX` annotations indicate the field should be injected with the corresponding Android resource from `res `folder.<br/>
+The resource id can be set in the annotation parameter, ie `@ResString(R.string.hello_word)`.<br/>
 If the resource id is not set, the name of the field will be used.<br/>
 
 ## **@ResString**
-The @ResString annotation can be used to retrieve string resources.
+The `@ResString` annotation can be used to retrieve string resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -15,7 +15,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResStringArray**
-The @ResStringArray annotation can be used to retrieve string-array resources.
+The `@ResStringArray` annotation can be used to retrieve string-array resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -27,7 +27,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResBoolean**
-The @ResBoolean annotation can be used to retrieve bool resources.
+The `@ResBoolean` annotation can be used to retrieve bool resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -39,7 +39,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResDimen**
-The @ResDimen annotation can be used to retrieve dimen resources.
+The `@ResDimen` annotation can be used to retrieve dimen resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -51,7 +51,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResInt**
-The @ResInt annotation can be used to retrieve integer resources.
+The `@ResInt` annotation can be used to retrieve integer resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -63,7 +63,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResIntArray**
-The @ResIntArray annotation can be used to retrieve integer-array resources.
+The `@ResIntArray` annotation can be used to retrieve integer-array resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -75,7 +75,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResColor**
-The @ResColor annotation can be used to retrieve color resources.
+The `@ResColor` annotation can be used to retrieve color resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -87,7 +87,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResDrawable**
-The @ResDrawable annotation can be used to retrieve drawable resources.
+The `@ResDrawable` annotation can be used to retrieve drawable resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -99,7 +99,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResAnimation**
-The @ResAnimation annotation can be used to retrieve animation resources.
+The `@ResAnimation` annotation can be used to retrieve animation resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
@@ -111,7 +111,7 @@ public class MyActivity extends AnnotationActivity{
 }
 ```
 ## **@ResLayoutAnimation**
-The @ResLayoutAnimation annotation can be used to retrieve layout-animation resources.
+The `@ResLayoutAnimation` annotation can be used to retrieve layout-animation resources.
 ```java
 @NActivity
 public class MyActivity extends AnnotationActivity{
