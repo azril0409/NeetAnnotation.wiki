@@ -6,19 +6,17 @@ Its value parameter will return on `onStartCommand`.<br/>
 ```java
 @NService
 public class MyService extends Service{
-
-    @Override
-    public void onCreate() {
-        super.onCreate();
-        BindService.onCreate(this);
+    @StartAction
+    void onStartAction(){
     }
 }
 ```
-or
+If want to get intent parameters.
+Use `StartAction.Extra`
 ```java
 @NService
 public class MyService extends AnnotationService{
     @StartAction
-    void onStartAction(){
+    void onStartAction(@StartAction.Extra("TEXT") text:String){
     }
 }
