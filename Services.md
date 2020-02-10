@@ -20,3 +20,16 @@ public class MyService extends AnnotationService{
     void onStartAction(@StartAction.Extra("TEXT") text:String){
     }
 }
+```
+In manifest.xml 
+```xml
+<manifest>
+    <application>
+        <service android:name="con.example.MyService_" />
+    </application>
+</manifest>
+```
+Start service method use
+```java
+MyService_.IntentBuilder(content).startService()
+```
