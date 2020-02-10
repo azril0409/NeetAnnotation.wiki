@@ -3,7 +3,6 @@ This is the library to simplifying your android code.
 # **Recipes**
 ## **Enhanced**
 * How to enhance [Activities](https://github.com/azril0409/NeetAnnotation/wiki/Activities)<br>
-* How to enhance [Application](https://github.com/azril0409/NeetAnnotation/wiki/Application)<br>
 * How to enhance [Fragments](https://github.com/azril0409/NeetAnnotation/wiki/Fragments)<br>
 * How to enhance [Services](https://github.com/azril0409/NeetAnnotation/wiki/Services)<br>
 * How to enhance [custom views](https://github.com/azril0409/NeetAnnotation/wiki/custom-views)<br>
@@ -13,7 +12,7 @@ This is the library to simplifying your android code.
 * How to inject [ViewById](https://github.com/azril0409/NeetAnnotation/wiki/ViewById)<br>
 * How to inject [Resources](https://github.com/azril0409/NeetAnnotation/wiki/Resources)<br>
 * How to inject [Intent Extras](https://github.com/azril0409/NeetAnnotation/wiki/intent-extras)<br>
-* How to inject [Android System Services](https://github.com/azril0409/NeetAnnotation/wiki/android-system-services)<br>
+* How to inject [Dagger](https://github.com/azril0409/NeetAnnotation/wiki/android-system-services)<br>
 
 ## **Event**
 * Listening to [click & long click events](https://github.com/azril0409/NeetAnnotation/wiki/Click-Events)<br>
@@ -65,32 +64,28 @@ public class MainActivity extends AnnotationActivity {
 ```
 **Code sample (for Kotlin)**
 ```Kotlin
-@ThreadHandler
-interface MainHander{
-    @NotProguard
-    fun doSomeThingInBackground()
-    @NotProguard
-    fun showResultInUIThread(newText:String)
-}
-
 @NActivity(R.layout.activity_main)
 class MainActivity :AnnotationActivity() {
     @ViewById(R.id.textView)
     lateinit var textView:TextView
-    @HandlerService
-    lateinit var mainHander:MainHander 
+    
+    @AfterAnnotation
+    fuc onInjected(){
+        textView.text = "Hello, Android."
+    }
 
     @Click(R.id.submit)
     fun submit() {
-         mainHander.doSomeThingInBackground()
+        doSomeThingInBackground()
     }
 
-    @Background
+    @ThreadOn(ThreadOn.Mode.Background)
     fun doSomeThingInBackground(){
-        mainHander.showResultInUIThread("Hello, Android")
+        val text = "Hello, NeetAnnotation."
+        showResultInUIThread(text)
     }
 
-    @UIThread
+    @ThreadOn(ThreadOn.Mode.UIThread, delayMillis = 10000)
     fun showResultInUIThread(newText:String){
         textView.text = newText
     }
