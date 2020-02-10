@@ -30,32 +30,27 @@ This is the library to simplifying your android code.
 
 **Code sample (for Java)**
 ```Java
-@ThreadHandler
-interface MainHander{
-    @NotProguard
-    void doSomeThingInBackground();
-    @NotProguard
-    void showResultInUIThread(String newText);
-}
-
 @NActivity(R.layout.activity_main)
 public class MainActivity extends AnnotationActivity {
     @ViewById(R.id.textView)
     TextView textView;
-    @HandlerService
-    MainHander mainHander;
+
+    @AfterAnnotation
+    void onInjected(){
+        textView.text = "Hello, Android."
+    }
 
     @Click(R.id.submit)
     void submit() {
-         mainHander.doSomeThingInBackground();
+        doSomeThingInBackground();
     }
 
-    @Background
+    @ThreadOn(ThreadOn.Mode.Background)
     void doSomeThingInBackground(){
-        mainHander.showResultInUIThread("Hello, Android");
+        showResultInUIThread("Hello, NeetAnnotation.")
     }
 
-    @UIThread
+    @ThreadOn(ThreadOn.Mode.UIThread, delayMillis = 10000)
     void showResultInUIThread(String newText){
         textView.setText(newText);
     }
@@ -80,8 +75,7 @@ class MainActivity :AnnotationActivity() {
 
     @ThreadOn(ThreadOn.Mode.Background)
     fun doSomeThingInBackground(){
-        val text = "Hello, NeetAnnotation."
-        showResultInUIThread(text)
+        showResultInUIThread("Hello, NeetAnnotation.")
     }
 
     @ThreadOn(ThreadOn.Mode.UIThread, delayMillis = 10000)
