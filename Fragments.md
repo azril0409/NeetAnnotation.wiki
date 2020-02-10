@@ -13,3 +13,7 @@ public class MyFragment extends Fragment{
     }
 }
 ```
+Create method.
+```java
+MyFragment_ArgumentBuilder().build()
+```
