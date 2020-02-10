@@ -22,3 +22,15 @@ public class MyActivity extends AppCompatActivity{
     }
 }
 ```
+In manifest.xml 
+```xml
+<manifest>
+    <application>
+        <activity android:name="con.example.MyActivity_" />
+    </application>
+</manifest>
+```
+Start service method use
+```java
+MyActivity_.IntentBuilder(content).startActivity()
+```
