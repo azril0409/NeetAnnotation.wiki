@@ -8,7 +8,7 @@ Its value parameter must be a valid layout id, that will be used as the Content 
 public class MyActivity extends Activity {
 
     @AfterAnnotation
-    fun onInjected() {
+    public void onInjected() {
     }
 }
 ```
@@ -18,7 +18,7 @@ or
 public class MyActivity extends AppCompatActivity{
 
     @AfterAnnotation
-    fun onInjected() {
+    public void onInjected() {
     }
 }
 ```
