@@ -24,9 +24,7 @@ This is the library to simplifying your android code.
 
 ## **Other**
 * How to handle [Activity results](https://github.com/azril0409/NeetAnnotation/wiki/OnActivityResult)<br>
-* How to use the simple [Rest API](https://github.com/azril0409/NeetAnnotation/wiki/Rest-API)<br>
-* How to use [SharedPreferences](https://github.com/azril0409/NeetAnnotation/wiki/SharedPreferences)<br>
-* How to use [HandlerService](https://github.com/azril0409/NeetAnnotation/wiki/HandlerService)<br>
+* How to use [ThreadOn](https://github.com/azril0409/NeetAnnotation/wiki/ThreadOn)<br>
 <br>
 
 **Code sample (for Java)**
