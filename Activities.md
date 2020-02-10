@@ -6,6 +6,7 @@ Its value parameter must be a valid layout id, that will be used as the Content 
 ```java
 @NActivity(R.layout.main)
 public class MyActivity extends Activity {
+
     @AfterAnnotation
     fun onInjected() {
     }
@@ -15,6 +16,7 @@ or
 ```java
 @NActivity(R.layout.main)
 public class MyActivity extends AppCompatActivity{
+
     @AfterAnnotation
     fun onInjected() {
     }
