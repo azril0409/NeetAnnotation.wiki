@@ -21,6 +21,7 @@ This is the library to simplifying your android code.
 * Listening to [text change events](https://github.com/azril0409/NeetAnnotation/wiki/Text-Change-Events)<br>
 * Listening to [Options Menu events](https://github.com/azril0409/NeetAnnotation/wiki/Options-Menu-Events)<br>
 * Listening to [Focus & Checked Change events](https://github.com/azril0409/NeetAnnotation/wiki/Checked-Change-Events)<br>
+* Subscribing to [Interactor](https://github.com/azril0409/NeetAnnotation/wiki/Interactor)<br>
 
 ## **Other**
 * How to handle [Activity results](https://github.com/azril0409/NeetAnnotation/wiki/OnActivityResult)<br>
