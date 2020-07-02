@@ -59,7 +59,7 @@ public class MainActivity extends AnnotationActivity {
 **Code sample (for Kotlin)**
 ```Kotlin
 @NActivity(R.layout.activity_main)
-class MainActivity :AnnotationActivity() {
+open class MainActivity :AnnotationActivity() {
     @ViewById(R.id.textView)
     lateinit var textView:TextView
     
