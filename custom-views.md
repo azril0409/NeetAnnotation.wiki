@@ -6,7 +6,7 @@ Its value parameter must be a valid layout id to inflate `View`
 ```java
 @NView(R.layout.my_view)
 public class MyView extends LinearLayout { 
-    @AfterAnnotation
+    @AfterInject
     fun onInjected() {
     }
 }
