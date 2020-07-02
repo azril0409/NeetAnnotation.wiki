@@ -7,7 +7,7 @@ Its value parameter must be a valid layout id, that will be used as the Content 
 @NActivity(R.layout.main)
 public class MyActivity extends Activity {
 
-    @AfterAnnotation
+    @AfterInject
     public void onInjected() {
     }
 }
