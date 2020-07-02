@@ -74,12 +74,12 @@ class MainActivity :AnnotationActivity() {
     }
 
     @ThreadOn(ThreadOn.Mode.Background)
-    fun doSomeThingInBackground(){
+    open fun doSomeThingInBackground(){
         showResultInUIThread("Hello, NeetAnnotation.")
     }
 
     @ThreadOn(ThreadOn.Mode.UIThread, delayMillis = 10000)
-    fun showResultInUIThread(newText:String){
+    open fun showResultInUIThread(newText:String){
         textView.text = newText
     }
 }
