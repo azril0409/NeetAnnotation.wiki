@@ -17,7 +17,7 @@ or
 @NActivity(R.layout.main)
 public class MyActivity extends AppCompatActivity{
 
-    @AfterAnnotation
+    @AfterInject
     public void onInjected() {
     }
 }
