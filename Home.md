@@ -35,7 +35,7 @@ public class MainActivity extends AnnotationActivity {
     @ViewById(R.id.textView)
     TextView textView;
 
-    @AfterAnnotation
+    @AfterInject
     void onInjected(){
         textView.text = "Hello, Android."
     }
@@ -63,7 +63,7 @@ class MainActivity :AnnotationActivity() {
     @ViewById(R.id.textView)
     lateinit var textView:TextView
     
-    @AfterAnnotation
+    @AfterInject
     fuc onInjected(){
         textView.text = "Hello, Android."
     }
