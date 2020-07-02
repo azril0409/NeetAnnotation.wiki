@@ -8,7 +8,7 @@ Its value parameter must be a valid layout id, that will be used as the View for
 @NFragment(R.layout.main)
 public class MyFragment extends Fragment{
 
-    @AfterAnnotation
+    @AfterInject
     fun onInjected() {
     }
 }
