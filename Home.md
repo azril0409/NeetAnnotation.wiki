@@ -64,7 +64,7 @@ class MainActivity :AnnotationActivity() {
     lateinit var textView:TextView
     
     @AfterInject
-    fuc onInjected(){
+    fun onInjected(){
         textView.text = "Hello, Android."
     }
 
