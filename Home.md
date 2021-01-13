@@ -12,7 +12,7 @@ This is the library to simplifying your android code.
 * How to inject [ViewById](https://github.com/azril0409/NeetAnnotation/wiki/ViewById)<br>
 * How to inject [Resources](https://github.com/azril0409/NeetAnnotation/wiki/Resources)<br>
 * How to inject [Intent Extras](https://github.com/azril0409/NeetAnnotation/wiki/intent-extras)<br>
-* How to inject [Dagger](https://github.com/azril0409/NeetAnnotation/wiki/android-system-services)<br>
+* How to inject [Dagger](https://github.com/azril0409/NeetAnnotation/wiki/NDagger)<br>
 
 ## **Event**
 * Listening to [click & long click events](https://github.com/azril0409/NeetAnnotation/wiki/Click-Events)<br>
