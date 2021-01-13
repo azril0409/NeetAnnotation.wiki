@@ -1,5 +1,5 @@
 ## **@NDagger**
-The N** annotation indicates by [Dagger2](https://github.com/google/dagger).<br/>
+The N** annotation support [Dagger2](https://github.com/google/dagger).<br/>
 First create the module.
 ```java
 @Module
