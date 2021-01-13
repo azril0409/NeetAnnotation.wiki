@@ -24,7 +24,7 @@ This is the library to simplifying your android code.
 * Subscribing to [Interactor](https://github.com/azril0409/NeetAnnotation/wiki/Interactor)<br>
 
 ## **Other**
-* How to handle [Activity results](https://github.com/azril0409/NeetAnnotation/wiki/OnActivityResult)<br>
+* How to handle [Activity results](https://github.com/azril0409/NeetAnnotation/wiki/ActivityResult)<br>
 * How to use [ThreadOn](https://github.com/azril0409/NeetAnnotation/wiki/ThreadOn)<br>
 <br>
 
