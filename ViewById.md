@@ -10,7 +10,7 @@ public class MyActivity extends AnnotationActivity{
     TextView textView;
 
     // Injects android.R.id.text2
-    @ViewById(resPackage="android")
+    @ViewById(resPackage = "android")
     TextView text2;
 }
 ```
