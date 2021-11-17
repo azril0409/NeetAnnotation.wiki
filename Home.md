@@ -30,9 +30,9 @@ This is the library to simplifying your android code.
 
 **Code sample (for Java)**
 ```Java
-@NActivity(R.layout.activity_main)
+@NActivity(ActivityMainBinding.class)
 public class MainActivity extends AnnotationActivity {
-    @ViewById(R.id.textView)
+    @ViewById
     TextView textView;
 
     @AfterInject
@@ -40,7 +40,7 @@ public class MainActivity extends AnnotationActivity {
         textView.text = "Hello, Android."
     }
 
-    @Click(R.id.submit)
+    @Click
     void submit() {
         doSomeThingInBackground();
     }
@@ -58,9 +58,9 @@ public class MainActivity extends AnnotationActivity {
 ```
 **Code sample (for Kotlin)**
 ```Kotlin
-@NActivity(R.layout.activity_main)
+@NActivity(ActivityMainBinding::class)
 open class MainActivity :AnnotationActivity() {
-    @ViewById(R.id.textView)
+    @ViewById
     lateinit var textView:TextView
     
     @AfterInject
@@ -68,7 +68,7 @@ open class MainActivity :AnnotationActivity() {
         textView.text = "Hello, Android."
     }
 
-    @Click(R.id.submit)
+    @Click
     fun submit() {
         doSomeThingInBackground()
     }
