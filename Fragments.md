@@ -3,9 +3,10 @@
 You can enhance your Fragment with the `@NFragment` annotation<br/>
 Its value parameter must be a valid layout id, that will be used as the View for return the `onCreateView`.
 
-**Usage example:**
+**Usage example:**<br/>
+This sample with resource layout my_activity.xml
 ```java
-@NFragment(FragmentMyBinding.class)
+@NFragment(MyFragmentBinding.class)
 public class MyFragment extends Fragment{
 
     @AfterInject
@@ -34,8 +35,6 @@ public class MyFragment extends Fragment{
     }
 }
 ```
-This sample pair layout with my_fragment.xml
-
 
 Create method.
 ```java
