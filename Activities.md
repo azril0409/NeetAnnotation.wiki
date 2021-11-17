@@ -4,8 +4,9 @@ The value parameter support [ViewBinding](https://developer.android.com/topic/li
 Also you can not input any parameter, Neet Annotation can automatically pair resource by name format.
 
 **Usage example:**
+This sample with resource layout my_activity.xml
 ```java
-@NActivity(ActivityMainBinding.class)
+@NActivity(MyActivityBinding.class)
 public class MyActivity extends AppCompatActivity {
 
     @AfterInject
@@ -33,7 +34,6 @@ public class MyActivity extends AppCompatActivity{
     }
 }
 ```
-This sample pair layout with my_activity.xml
 
 In manifest.xml 
 ```xml
