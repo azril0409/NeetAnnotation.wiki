@@ -5,7 +5,7 @@ Its value parameter must be a valid layout id, that will be used as the View for
 
 **Usage example:**
 ```java
-@NFragment(R.layout.main)
+@NFragment(FragmentMyBinding.class)
 public class MyFragment extends Fragment{
 
     @AfterInject
@@ -13,7 +13,33 @@ public class MyFragment extends Fragment{
     }
 }
 ```
+or
+
+```java
+@NFragment(resName = "my_fragment")
+public class MyFragment extends Fragment{
+
+    @AfterInject
+    fun onInjected() {
+    }
+}
+```
+or
+```java
+@NFragment
+public class MyFragment extends Fragment{
+
+    @AfterInject
+    fun onInjected() {
+    }
+}
+```
+This sample pair layout with my_fragment.xml
+
+
 Create method.
 ```java
 MyFragment_ArgumentBuilder().build()
 ```
+***
+[Home](/azril0409/NeetAnnotation/wiki)
