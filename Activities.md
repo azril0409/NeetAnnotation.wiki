@@ -15,6 +15,16 @@ public class MyActivity extends AppCompatActivity {
 ```
 or
 ```java
+@NActivity(resName = "my_activity")
+public class MyActivity extends AppCompatActivity{
+
+    @AfterInject
+    public void onInjected() {
+    }
+}
+```
+or
+```java
 @NActivity
 public class MyActivity extends AppCompatActivity{
 
