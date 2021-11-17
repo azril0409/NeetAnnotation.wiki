@@ -5,7 +5,7 @@ If the view id is not set, the name of the field will be used.
 ```java
 @NActivity (R.layout.main)
 public class MyActivity extends AnnotationActivity{
-    @ViewById(R.id.text1)
+    @ViewById("text1")
     TextView textView;
 
     // Injects R.id.text2
@@ -13,3 +13,5 @@ public class MyActivity extends AnnotationActivity{
     TextView text2;
 }
 ```
+***
+[Home](/azril0409/NeetAnnotation/wiki)
