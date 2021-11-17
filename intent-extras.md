@@ -63,5 +63,6 @@ void addFragment(){
     fragmentTransaction.add(R.id.frameLayout, myFragment);
     fragmentTransaction.commit();
 }
-
 ```
+***
+[Home](/azril0409/NeetAnnotation/wiki)
