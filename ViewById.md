@@ -5,11 +5,12 @@ If the view id is not set, the name of the field will be used.
 ```java
 @NActivity (R.layout.main)
 public class MyActivity extends AnnotationActivity{
+    // Injects R.id.text1
     @ViewById("text1")
     TextView textView;
 
-    // Injects R.id.text2
-    @ViewById
+    // Injects android.R.id.text2
+    @ViewById(resPackage="android")
     TextView text2;
 }
 ```
