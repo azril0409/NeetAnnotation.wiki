@@ -2,7 +2,7 @@
 You can enhance your View with the `@NView` annotation<br/>
 Its value parameter must be a valid layout id to inflate `View`
 
-**Usage example:**
+**Usage example:**<br/>
 This sample with resource layout my_view.xml
 ```java
 @NView(MyViewBinding.class)
