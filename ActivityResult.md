@@ -1,36 +1,43 @@
-`@ActivityResult` is intended to be used on methods to receive results from an activity(or fragment) started with startActivityForResult(Intent, int).<br/>
+`@ActivityResult` is intended to be used on methods to receive results from an activity(or fragment)<br/>
 
-The method may have multiple parameters :
-* An `android.content.Intent` which will be the intent given in void `ActivityResult(int, int, Intent)`.
-* An `android.os.Bundle` which will be the `intent.getExtras()`.
-Any native, `android.os.Parcelable` or `java.io.Serializable` parameters annotated with `@OnActivityResult.Extra` which will be the extra put in the intent. The key of this extra is the value of the annotation `@OnActivityResult.Extra` if set or the name of the parameter
+* StartActivityForResult
+* StartIntentSenderForResult
+* RequestMultiplePermissions
+* RequestPermission
+* TakePicturePreview
+* TakePicture
+* CaptureVideo - An ActivityResultContract to take a video saving it into the provided content-Uri.
+* PickContact
+* GetContent
+* GetMultipleContents
+* OpenDocument
+* OpenMultipleDocuments
+* OpenDocumentTree
+* CreateDocument
 
 **Usage example:**
 ```java
 @NActivity
 public class MyActivity extends Activity{
-    @ActivityResult(REQUEST_CODE)
-    void onResultOK(Intent data) {
-        //TODO something when requestCode is REQUEST_CODE and
-        //resultCode is android.app.Activity.RESULT_OK
+    void startSecondActivity(){
+        Intent intent = new Intent(this, SecondActivity.class);
+        new MyActivity_.Launcher(this).launchForOnResultOK(intent);
     }
 
-    @ActivityResult(REQUEST_CODE2)
+    void requestPermission(){
+        new MyActivity_.Launcher(this).launchForOnRequestPermissionResult(android.Manifest.permission.BLUETOOTH);
+    }
+
+    @ActivityResult
     void onResultOK(Bundle data) {
-        //TODO something when requestCode is REQUEST_CODE2 and
-        //resultCode is android.app.Activity.RESULT_OK
     }
 
-    @ActivityResult(value = REQUEST_CODE, resultCode = RESULT_CANCELED)
+    @ActivityResult(RESULT_CANCELED)
     void onResultCanceled(@OnActivityResult.Extra("name") String name) {
-        //TODO something when requestCode is REQUEST_CODE and
-        //resultCode is android.app.Activity.RESULT_CANCELED
     }
 
-    @ActivityResult(value = REQUEST_CODE2, resultCode = RESULT_CANCELED)
-    void onResultCanceled() {
-        //TODO something when requestCode is REQUEST_CODE2 and
-        //resultCode is android.app.Activity.RESULT_CANCELED
+    @ActivityResult(contract = ActivityResult.Contract.RequestPermission)
+    void onRequestPermissionResult(boolean result) {
     }
 }
 ```
